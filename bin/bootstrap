@@ -131,13 +131,8 @@ function apply_git_config() {
   git config --global user.email "david.lantos@gmail.com"
   git config --global user.name "David Lantos"
 
-  if [ "$UNAME" = "Darwin" ]; then
-    git config --global user.signingkey "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGzH4nIgxfZrflrMxiyfDBjs43nVwFrG+SSlkGJUvWXV"
-    git config --global gpg.format "ssh"
-    git config --global gpg.ssh.program "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
-  else
-    git config --global user.signingkey "0x46744D6E3CC64734"
-  fi
+  git config --global user.signingkey "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ35yTwubNtYbsjsZXDorQpPRQ3eYPWKieL8YW6oh5Yl"
+  git config --global gpg.format "ssh"
   git config --global commit.gpgsign "true"
 
   git config --global core.excludesfile "$DOTFILES/configuration/.gitignore"
