@@ -11,9 +11,9 @@ Exceptions are for exceptional circumstances, not control flow.
 ## Commits
 
 Use small, self-contained commits, where possible.
-Lead with why we are making these changes, from the benefactor's perspective.
-Do not describe what engineers can read from the changed code.
-Use ASD-STE100 Simplified Technical English for the commit messages.
+Say why the change helps its beneficiary. Do not repeat what the diff shows.
+Write commits in Simplified Technical English. Check the message against it before proposing it.
+State one fact per sentence.
 
 ## Pull requests
 
