@@ -20,6 +20,13 @@ Use ASD-STE100 Simplified Technical English for the commit messages.
 Use GitHub's native PR stacking.
 Open PRs as drafts.
 
+## Worktrees
+
+When the user asks for a new worktree for a task, the task's work happens in that worktree's own chat tab.
+Create the worktree with the task, which starts its session.
+This counts as the user's explicit request to start that session.
+Do not do the work from the current session.
+
 ## Decisions and communication
 
 Ask the user to disambiguate and for decisions. Do not assume an answer.
