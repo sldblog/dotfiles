@@ -12,8 +12,8 @@ Exceptions are for exceptional circumstances, not control flow.
 
 Use small, self-contained commits, where possible.
 Say why the change helps its beneficiary. Do not repeat what the diff shows.
-Write commits in Simplified Technical English. Check the message against it before proposing it.
-State one fact per sentence.
+Write commits in simple, concise English. Check the message against it before proposing it.
+No phrasal verbs.
 
 ## Pull requests
 
